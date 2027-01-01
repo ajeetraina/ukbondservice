@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+html { scroll-behavior: smooth; }
+body { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; }
+
+.card { border-radius: 1rem; border: 1px solid rgb(226 232 240); background: #fff; box-shadow: 0 1px 2px rgba(16,24,40,.06); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .375rem; border-radius: .75rem; padding: .5rem .875rem; font-size: 13px; font-weight: 700; transition: transform .05s ease; cursor: pointer; }
+.btn:active { transform: scale(.98); }
+.btn-primary { background: #0f172a; color: #fff; }
+.btn-primary:hover { background: #334155; }
+.btn-orange { background: #ea580c; color: #fff; }
+.btn-orange:hover { background: #f97316; }
+.btn-green { background: #15803d; color: #fff; }
+.btn-green:hover { background: #16a34a; }
+.btn-ghost { border: 1px solid rgb(203 213 225); background: #fff; }
+.btn-ghost:hover { background: #f8fafc; }
+.input { width: 100%; border-radius: .75rem; border: 1px solid rgb(203 213 225); background: #fff; padding: .5rem .75rem; font-size: 13px; outline: none; }
+.input:focus { border-color: #f97316; box-shadow: 0 0 0 3px rgba(249,115,22,.15); }
+.label { margin-bottom: .25rem; display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: #64748b; }
+.badge { display: inline-flex; align-items: center; gap: .25rem; border-radius: 9999px; padding: .125rem .5rem; font-size: 11px; font-weight: 700; white-space: nowrap; }
+.table-wrap { overflow-x: auto; border-radius: .75rem; border: 1px solid rgb(226 232 240); }
+table.grid-table { width: 100%; min-width: 640px; text-align: left; font-size: 13px; border-collapse: collapse; }
+table.grid-table th { background: #f8fafc; padding: .5rem .75rem; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: #64748b; white-space: nowrap; }
+table.grid-table td { border-top: 1px solid rgb(241 245 249); padding: .5rem .75rem; vertical-align: top; }
+.section-title { font-size: 15px; font-weight: 800; color: #0f172a; }
+@media (min-width: 640px) { .section-title { font-size: 18px; } }
+.muted { font-size: 12px; color: #64748b; }
+.progress { height: .5rem; overflow: hidden; border-radius: 9999px; background: #f1f5f9; }
+.progress > div { height: 100%; border-radius: 9999px; background: linear-gradient(to right, #f97316, #16a34a); }
